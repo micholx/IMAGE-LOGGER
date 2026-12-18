@@ -1,0 +1,18 @@
+{
+  "buduje": [
+    {
+      "źródło": "api/main.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "przepisuje": [
+    {
+      "źródło": "/image.png",
+      "destination": "api/main.py"
+    },
+    {
+      "źródło": "/(.*)",
+      "destination": "api/main.py"
+    }
+  ]
+}
